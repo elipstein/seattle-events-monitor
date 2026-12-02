@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:17:13.829618+00:00",
-  "count": 5,
+  "generated_at": "2026-12-02T11:22:49.970372+00:00",
+  "count": 8,
   "events": [
     {
       "id": "html:Pacific Science Center:0:Sensory-Friendly Hours",
@@ -17,9 +17,9 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:1:Igniter Evening: Flutter & Flourish",
-      "title": "Igniter Evening: Flutter & Flourish",
-      "url": "https://pacificsciencecenter.org/events/igniter-evening-flutter-flourish/",
+      "id": "html:Pacific Science Center:1:Corporate Member Weekend",
+      "title": "Corporate Member Weekend",
+      "url": "https://pacificsciencecenter.org/events/corporate-member-weekend/",
       "venue": "Pacific Science Center",
       "city": "Seattle",
       "state": "WA",
@@ -31,9 +31,9 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:2:Corporate Member Weekend",
-      "title": "Corporate Member Weekend",
-      "url": "https://pacificsciencecenter.org/events/corporate-member-weekend/",
+      "id": "html:Pacific Science Center:2:Igniter Evening: Flutter & Flourish",
+      "title": "Igniter Evening: Flutter & Flourish",
+      "url": "https://pacificsciencecenter.org/events/igniter-evening-flutter-flourish/",
       "venue": "Pacific Science Center",
       "city": "Seattle",
       "state": "WA",
@@ -59,7 +59,49 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:4:PacSci Ignite Luncheon",
+      "id": "html:Pacific Science Center:4:Laser Winter Wonderland",
+      "title": "Laser Winter Wonderland",
+      "url": "https://pacificsciencecenter.org/events/laser-winter-wonderland/",
+      "venue": "Pacific Science Center",
+      "city": "Seattle",
+      "state": "WA",
+      "start": null,
+      "lane": "local",
+      "category": "talks",
+      "source": "html:Pacific Science Center",
+      "matched_watchlist_name": null,
+      "flight_hours": null
+    },
+    {
+      "id": "html:Pacific Science Center:5:Laser Artist\u2019s Choice",
+      "title": "Laser Artist\u2019s Choice",
+      "url": "https://pacificsciencecenter.org/events/laser-artists-choice/",
+      "venue": "Pacific Science Center",
+      "city": "Seattle",
+      "state": "WA",
+      "start": null,
+      "lane": "local",
+      "category": "talks",
+      "source": "html:Pacific Science Center",
+      "matched_watchlist_name": null,
+      "flight_hours": null
+    },
+    {
+      "id": "html:Pacific Science Center:6:Laser New Year\u2019s Eve",
+      "title": "Laser New Year\u2019s Eve",
+      "url": "https://pacificsciencecenter.org/events/laser-nye/",
+      "venue": "Pacific Science Center",
+      "city": "Seattle",
+      "state": "WA",
+      "start": null,
+      "lane": "local",
+      "category": "talks",
+      "source": "html:Pacific Science Center",
+      "matched_watchlist_name": null,
+      "flight_hours": null
+    },
+    {
+      "id": "html:Pacific Science Center:7:PacSci Ignite Luncheon",
       "title": "PacSci Ignite Luncheon",
       "url": "https://pacificsciencecenter.org/events/luncheon/",
       "venue": "Pacific Science Center",
