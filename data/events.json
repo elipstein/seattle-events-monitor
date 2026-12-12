@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:13:31.271161+00:00",
-  "count": 7,
+  "generated_at": "2026-12-12T06:11:55.200723+00:00",
+  "count": 6,
   "events": [
     {
       "id": "html:Pacific Science Center:0:Sensory-Friendly Hours",
@@ -17,21 +17,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:1:Corporate Member Weekend",
-      "title": "Corporate Member Weekend",
-      "url": "https://pacificsciencecenter.org/events/corporate-member-weekend/",
-      "venue": "Pacific Science Center",
-      "city": "Seattle",
-      "state": "WA",
-      "start": null,
-      "lane": "local",
-      "category": "talks",
-      "source": "html:Pacific Science Center",
-      "matched_watchlist_name": null,
-      "flight_hours": null
-    },
-    {
-      "id": "html:Pacific Science Center:2:Science After Dark: Gift Lab",
+      "id": "html:Pacific Science Center:1:Science After Dark: Gift Lab",
       "title": "Science After Dark: Gift Lab",
       "url": "https://pacificsciencecenter.org/events/giftlab/",
       "venue": "Pacific Science Center",
@@ -45,7 +31,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:3:Laser Winter Wonderland",
+      "id": "html:Pacific Science Center:2:Laser Winter Wonderland",
       "title": "Laser Winter Wonderland",
       "url": "https://pacificsciencecenter.org/events/laser-winter-wonderland/",
       "venue": "Pacific Science Center",
@@ -59,7 +45,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:4:Laser Artist\u2019s Choice",
+      "id": "html:Pacific Science Center:3:Laser Artist\u2019s Choice",
       "title": "Laser Artist\u2019s Choice",
       "url": "https://pacificsciencecenter.org/events/laser-artists-choice/",
       "venue": "Pacific Science Center",
@@ -73,7 +59,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:5:Laser New Year\u2019s Eve",
+      "id": "html:Pacific Science Center:4:Laser New Year\u2019s Eve",
       "title": "Laser New Year\u2019s Eve",
       "url": "https://pacificsciencecenter.org/events/laser-nye/",
       "venue": "Pacific Science Center",
@@ -87,7 +73,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:6:PacSci Ignite Luncheon",
+      "id": "html:Pacific Science Center:5:PacSci Ignite Luncheon",
       "title": "PacSci Ignite Luncheon",
       "url": "https://pacificsciencecenter.org/events/luncheon/",
       "venue": "Pacific Science Center",
