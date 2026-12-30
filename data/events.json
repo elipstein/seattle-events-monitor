@@ -1,23 +1,9 @@
 {
-  "generated_at": "2026-12-29T20:30:46.009917+00:00",
-  "count": 5,
+  "generated_at": "2026-12-30T19:56:37.947724+00:00",
+  "count": 4,
   "events": [
     {
-      "id": "html:Pacific Science Center:0:Laser Artist\u2019s Choice",
-      "title": "Laser Artist\u2019s Choice",
-      "url": "https://pacificsciencecenter.org/events/laser-artists-choice/",
-      "venue": "Pacific Science Center",
-      "city": "Seattle",
-      "state": "WA",
-      "start": null,
-      "lane": "local",
-      "category": "talks",
-      "source": "html:Pacific Science Center",
-      "matched_watchlist_name": null,
-      "flight_hours": null
-    },
-    {
-      "id": "html:Pacific Science Center:1:Sensory-Friendly Hours",
+      "id": "html:Pacific Science Center:0:Sensory-Friendly Hours",
       "title": "Sensory-Friendly Hours",
       "url": "https://pacificsciencecenter.org/events/sensory-hours/",
       "venue": "Pacific Science Center",
@@ -31,7 +17,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:2:Laser New Year\u2019s Eve",
+      "id": "html:Pacific Science Center:1:Laser New Year\u2019s Eve",
       "title": "Laser New Year\u2019s Eve",
       "url": "https://pacificsciencecenter.org/events/laser-nye/",
       "venue": "Pacific Science Center",
@@ -45,7 +31,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:3:Science After Dark",
+      "id": "html:Pacific Science Center:2:Science After Dark",
       "title": "Science After Dark",
       "url": "https://pacificsciencecenter.org/events/sad-getsteamy/",
       "venue": "Pacific Science Center",
@@ -59,7 +45,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:4:PacSci Ignite Luncheon",
+      "id": "html:Pacific Science Center:3:PacSci Ignite Luncheon",
       "title": "PacSci Ignite Luncheon",
       "url": "https://pacificsciencecenter.org/events/luncheon/",
       "venue": "Pacific Science Center",
