@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T19:56:37.947724+00:00",
-  "count": 4,
+  "generated_at": "2026-12-31T20:16:27.044157+00:00",
+  "count": 6,
   "events": [
     {
       "id": "html:Pacific Science Center:0:Sensory-Friendly Hours",
@@ -31,7 +31,21 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:2:Science After Dark",
+      "id": "html:Pacific Science Center:2:January 2027 Laser Schedule",
+      "title": "January 2027 Laser Schedule",
+      "url": "https://pacificsciencecenter.org/events/january-27-laser/",
+      "venue": "Pacific Science Center",
+      "city": "Seattle",
+      "state": "WA",
+      "start": null,
+      "lane": "local",
+      "category": "talks",
+      "source": "html:Pacific Science Center",
+      "matched_watchlist_name": null,
+      "flight_hours": null
+    },
+    {
+      "id": "html:Pacific Science Center:3:Science After Dark",
       "title": "Science After Dark",
       "url": "https://pacificsciencecenter.org/events/sad-getsteamy/",
       "venue": "Pacific Science Center",
@@ -45,7 +59,21 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:3:PacSci Ignite Luncheon",
+      "id": "html:Pacific Science Center:4:Engineering Day",
+      "title": "Engineering Day",
+      "url": "https://pacificsciencecenter.org/events/engineering-day/",
+      "venue": "Pacific Science Center",
+      "city": "Seattle",
+      "state": "WA",
+      "start": null,
+      "lane": "local",
+      "category": "talks",
+      "source": "html:Pacific Science Center",
+      "matched_watchlist_name": null,
+      "flight_hours": null
+    },
+    {
+      "id": "html:Pacific Science Center:5:PacSci Ignite Luncheon",
       "title": "PacSci Ignite Luncheon",
       "url": "https://pacificsciencecenter.org/events/luncheon/",
       "venue": "Pacific Science Center",
