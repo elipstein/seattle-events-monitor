@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:16:27.044157+00:00",
-  "count": 6,
+  "generated_at": "2027-01-01T20:35:09.951794+00:00",
+  "count": 5,
   "events": [
     {
       "id": "html:Pacific Science Center:0:Sensory-Friendly Hours",
@@ -17,21 +17,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:1:Laser New Year\u2019s Eve",
-      "title": "Laser New Year\u2019s Eve",
-      "url": "https://pacificsciencecenter.org/events/laser-nye/",
-      "venue": "Pacific Science Center",
-      "city": "Seattle",
-      "state": "WA",
-      "start": null,
-      "lane": "local",
-      "category": "talks",
-      "source": "html:Pacific Science Center",
-      "matched_watchlist_name": null,
-      "flight_hours": null
-    },
-    {
-      "id": "html:Pacific Science Center:2:January 2027 Laser Schedule",
+      "id": "html:Pacific Science Center:1:January 2027 Laser Schedule",
       "title": "January 2027 Laser Schedule",
       "url": "https://pacificsciencecenter.org/events/january-27-laser/",
       "venue": "Pacific Science Center",
@@ -45,7 +31,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:3:Science After Dark",
+      "id": "html:Pacific Science Center:2:Science After Dark",
       "title": "Science After Dark",
       "url": "https://pacificsciencecenter.org/events/sad-getsteamy/",
       "venue": "Pacific Science Center",
@@ -59,7 +45,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:4:Engineering Day",
+      "id": "html:Pacific Science Center:3:Engineering Day",
       "title": "Engineering Day",
       "url": "https://pacificsciencecenter.org/events/engineering-day/",
       "venue": "Pacific Science Center",
@@ -73,7 +59,7 @@
       "flight_hours": null
     },
     {
-      "id": "html:Pacific Science Center:5:PacSci Ignite Luncheon",
+      "id": "html:Pacific Science Center:4:PacSci Ignite Luncheon",
       "title": "PacSci Ignite Luncheon",
       "url": "https://pacificsciencecenter.org/events/luncheon/",
       "venue": "Pacific Science Center",
